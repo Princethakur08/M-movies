@@ -1,0 +1,859 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+ 
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Option 1: Include in HTML -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+
+    <header>
+        <nav>
+            <a href="/" class="logo"><img src="img/logo m.png"></a>
+            <div class="end_bx">
+                <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">Category</a></li>
+            </ul>
+            <div class="search">
+                <input type="text" placeholder="Search Movies..." id="search">
+                <i class="fas fa-search" id="search_icon"></i>
+               
+            </div>
+            <div class="bell">
+              
+                <i class="fa-sharp fa-solid fa-bell"></i>
+               
+            </div>
+            <div class="user">
+                <img src="img/user.png">
+            </div>
+           
+        </nav>
+        <div class="content">
+                <h6>Duration: <span id="header_dur">1h 47min</span></h6>
+                <h3 id="header_gen"><i class="fa-solid fa-star"></i>6.5
+                <span>Action / Advanture / sci-fi</span></h3>
+                <h1 id="header_title">Rampage</h1>
+                <p id="header_pra">Rampage is a 2018 American science fiction action adventure monster film directed by Brad Peyton and loosely based on the video game series of the same name by Midway Games, from a screenplay by Ryan Engle, Carlton Cuse, Ryan J. Condal and Adam Sztykiel. The film stars Dwayne Johnson in the lead role, Naomie Harris, Malin Åkerman, Jake Lacy, Joe Manganiello and Jeffrey Dean Morgan.</p>
+                <div class="btns">
+                    <a href="#video"><button><i class="fa-solid fa-play" id="play_btn"></i>WATCH</button></a>
+
+                    <button><i class="fa-solid fa-plus"></i>ADD LIST</button>
+                </div>
+
+
+        </div>
+        <div class="sliders_btns">
+           
+            <h6 class="sliders"></h6>
+            <h6 class="sliders"></h6>
+            <h6 class="sliders"></h6>
+        </div>
+    </header>
+    <!-- tranding box start -->
+    <div class="tranding_bx">
+        <li><a href="#" class="active"><i class="fa-solid fa-angles-up"></i> Trends Now<span></span></a></li>
+        <li><a href="#" class=""><i class="fa-solid fa-fire"></i> Popular <span></span></a></li>
+        <li><a href="#"><i class="fa-solid fa-star"></i> Prefrences <span></span></a></li>
+        <li><a href="#"><i class="fa-solid fa-plus"></i> Recently Added<span></span></a></li>
+    </div>
+<!-- category box start -->
+<div class="cato_bx" id="cato_bx">
+    <button>Action</button>
+    <button>Crime</button>
+    <button>Adventure</button>
+    <button>Biography</button>
+    <button>Animation</button>
+    <button>Comedy</button>
+    <button>Documentry</button>
+    <button>Drama</button>
+    <button>Website</button>
+    <button>18+</button>
+    <button>Sci.fi</button>
+    <button>Horor</button>
+
+    <div class="cato_left_right">
+    <i class="fa-solid fa-angle-down" id="left_scroll"></i>
+</div>
+<div  class="cato_left_right">
+<i class="fa-solid fa-angle-down" id="right_scroll"></i>
+</div>
+</div>
+<div class="movie_bx_1" id="mvoes_bx_1">
+    <button id="left_scroll1">  <i class="fa-solid fa-angle-down" id="left_scroll"></i></button>
+    <button id="right_scroll1">  <i class="fa-solid fa-angle-down" id="left_scroll"></i></button>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/venom2.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/peter.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+
+        <a href="#">
+            <img src="mimg/abcd.jpg" alt="">
+        <div class="content">
+            <h5>ABCD</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>8.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/god.jpg" alt="">
+        <div class="content">
+            <h5>Godzilla</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/john wick.jpg" alt="">
+        <div class="content">
+            <h5>The-Manor</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>8.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/bagi.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/peter.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/The-Manor.webp" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/theblackwater.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/opertion.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/bad boys.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/fukray.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/subh.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/aqwaman.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/killing gunther.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/the gazi attck.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/god.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+  
+  
+  
+    </div>
+    
+    
+</div>
+<!-- video box start -->
+<div class="video_bx">
+    <video autoplay loop muted src="VENOM_ THE LAST DANCE - New Hindi Trailer _ In Cinemas October 24 - Sony Pictures India (1080p, h264, youtube).mp4" id="video"></video>
+
+   
+    <div class="control">
+    <div class="play_radio">
+        <i class="bi bi-play-fill" id="play"></i>
+        <i class="bi bi-arrow-clockwise"></i>
+        <span>10</span>
+    </div>
+    <div class="start_seekbar_end">
+        <span>28.04</span>
+      <div class="seek">
+       <input type="range">
+        <h5></h5>
+        <h4></h4>
+        <h6></h6>
+      </div>
+        <span>40.06</span>
+
+    </div>
+    <div class="cc_vol_screen">
+        <i class="bi bi-badge-cc-fill"></i>
+        <i class="bi bi-volume-up-fill" id="vol_icon"></i>
+         <!-- <input type="range" name="vol" id="vol"> -->
+        <i class="bi bi-arrows-fullscreen"></i>
+    </div>
+</div>
+<h4 class="title_video">Transformers in hd coming soon
+  <div class="video_list"> 
+<img src="img/121213.jpg" alt="" class="video_1">
+<img src="img/121214.jpg" alt="" class="video_1">
+<img src="img/121215.jpg" alt="" class="video_1">
+</div>  
+<!-- <img src="img/121215.jpg" alt=""> -->
+
+</div>
+ <!-- tranding box2 start -->
+ <div class="tranding_bx" style="margin-top: 20px;">
+    <li><a href="#" class="active"><i class="fa-solid fa-photo-film"></i> Movies<span></span></a></li>
+    <li><a href="#" class=""><i class="fa-solid fa-film"></i>Series <span></span></a></li>
+    <li><a href="#"><i class="fa-solid fa-check"></i> Original-series <span></span></a></li>
+    <li><a href="#"><i class="fa-solid fa-plus"></i> Trailer<span></span></a></li>
+
+</div>
+<div class="movie_bx_1 movie_bx_2">
+    <button id="left_scroll1">  <i class="fa-solid fa-angle-down" id="left_scroll"></i></button>
+    <button id="right_scroll1">  <i class="fa-solid fa-angle-down" id="left_scroll"></i></button>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/jumanjithenext.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/venom2.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/kgf.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+
+        <a href="#">
+            <img src="mimg/abcd.jpg" alt="">
+        <div class="content">
+            <h5>ABCD</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>8.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/god.jpg" alt="">
+        <div class="content">
+            <h5>Godzilla</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/The-Manor.webp" alt="">
+        <div class="content">
+            <h5>The-Manor</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>8.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/killing gunther.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/king.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/peter.jpg" alt="">
+        <div class="content">
+            <h5>peter Rabbit</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>7.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/love aaj.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/venom2.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/MOST-DANGEROUS-GAME.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/red_notice.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/venom2.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/danger close.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/venom2.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/x man.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/hard night.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/x man.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/legion.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/extraction.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/kgf.webp" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/ateet.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+    <div class="card">
+        <a href="#">
+            <img src="mimg/ince.jpg" alt="">
+        <div class="content">
+            <h5>Venom 2</h5>
+            <h6>
+                <span>2018</span>
+                <div class="rate">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h6>6.5</h6>
+                </div>
+            </h6>
+        </div>
+        </a>
+    </div>
+  
+  
+  
+   
+    
+       
+</div>
+
+
+     <script src="app.js"></script> 
+    
+    </body>
+  
+</html>
